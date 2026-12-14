@@ -175,10 +175,11 @@ footer{padding:64px 0 88px;border-top:1px solid var(--line);color:var(--muted);f
 <section>
   <div class="wrap narrow">
     <p class="eyebrow">A solução</p>
-    <h2>Uma máquina igual para todo mundo, que liga quando precisa e desliga sozinha.</h2>
+    <h2>Cada estrategista com a sua máquina, todas idênticas, ligadas só quando precisa.</h2>
     <p class="lead" style="margin-bottom:32px">O Cortez inteiro passa a morar num ambiente Linux hospedado pelo GitHub. O estrategista abre, manda o vídeo, pede a edição em português e baixa o resultado. O computador dele só faz o upload e o download.</p>
-    <p>O ambiente é descrito num arquivo versionado junto com o projeto. Isso quer dizer que a máquina de cada pessoa nasce idêntica: mesma versão do sistema, do ffmpeg, do Python e de cada biblioteca. Quando corrigimos um erro, a correção entra no projeto e aparece para todos na próxima vez que ligarem — ninguém precisa reinstalar nada à mão.</p>
-    <p>Cada estrategista tem a própria conta e a própria máquina. Os arquivos de um cliente não passam pela máquina de outra pessoa, e o trabalho de um não derruba o do outro.</p>
+    <p><b>Não é uma máquina compartilhada.</b> Cada pessoa tem a própria conta no GitHub, o próprio repositório e a própria máquina, com a própria cota gratuita. Os arquivos de um cliente não passam pela máquina de outra pessoa, o trabalho de um não derruba o do outro, e ninguém fica na fila esperando o outro terminar de renderizar.</p>
+    <p>Idênticas não quer dizer compartilhadas: o ambiente é descrito num arquivo versionado junto com o projeto, e por isso a máquina de cada pessoa nasce igual à das outras — mesma versão do sistema, do ffmpeg, do Python e de cada biblioteca. Quando corrigimos um erro, a correção entra no projeto e aparece para todos na próxima vez que ligarem, sem ninguém reinstalar nada à mão.</p>
+    <div class="note"><b>Esta é a proposta do MVP, e ela tem um porquê financeiro.</b> A cota gratuita existe só em conta pessoal. Se a empresa centralizar tudo numa conta de organização, o processamento passa a ser pago desde a primeira hora — a conta de organização não recebe cota nenhuma. Começar distribuído não é só mais simples: é o que mantém o custo em zero.</div>
     <div class="note good"><b>Por que isso importa no dia a dia:</b> a máquina desliga sozinha depois de 30 minutos parada. Ninguém precisa lembrar de encerrar nada para não gastar cota — mas também ninguém deve deixá-la ligada de propósito, porque o relógio corre enquanto ela está de pé, mesmo sem renderizar.</div>
   </div>
 </section>
@@ -406,7 +407,7 @@ python3 factory.py setup --host claude --apply</code></pre>
       <div class="ans"><p>Porque a receita da máquina é um arquivo dentro do projeto, não uma instalação manual. Quem liga a máquina hoje e quem liga daqui a dois meses recebem o mesmo ambiente.</p><p>É o oposto do que acontece em computadores pessoais, onde cada um atualiza o que quer, quando quer.</p></div></details>
 
       <details><summary>Dá para várias pessoas trabalharem ao mesmo tempo?</summary>
-      <div class="ans"><p>Dá, e é justamente a razão de cada uma ter a própria conta e a própria máquina. As cotas são por conta: cinco estrategistas somam cinco cotas gratuitas, não dividem uma.</p></div></details>
+      <div class="ans"><p>Dá, e é justamente a razão de cada uma ter a própria conta e a própria máquina. As cotas são por conta: cinco estrategistas somam cinco cotas gratuitas, não dividem uma.</p><p>Se em vez disso a empresa montasse uma única máquina central, ela seria paga, teria fila de espera e um vídeo pesado travaria o trabalho de quem chegasse depois.</p></div></details>
 
       <details><summary>E se o GitHub mudar as regras do plano gratuito?</summary>
       <div class="ans"><p>É um risco real e vale assumir. O que protege a agência é que o Cortez não depende do GitHub: ele roda em qualquer máquina Linux. Se a cota mudar, a saída é alugar uma máquina de processador comum em outra nuvem e refazer a conta por hora.</p><p>Os valores desta página foram conferidos na documentação do GitHub em dezembro de 2026 e devem ser reconferidos antes de qualquer decisão de orçamento.</p></div></details>
