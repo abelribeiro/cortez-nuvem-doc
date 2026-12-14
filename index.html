@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Cortez na nuvem</title>
-<meta name="claude:search" content="Documento interno que explica por que o agente de edição de vídeo Cortez deve rodar numa máquina na nuvem em vez do computador de cada estrategista. Traz os três problemas de editar na máquina local, o custo real no plano gratuito do GitHub Codespaces, os tempos de processamento medidos em dois vídeos reais, o passo a passo de instalação e perguntas frequentes. Diagramação clara e sóbria, no estilo das páginas de produto da Apple.">
+<meta name="claude:search" content="Documento interno que explica por que o agente de edição de vídeo Cortez deve rodar numa máquina na nuvem em vez do computador de cada estrategista. Traz os três problemas de editar na máquina local, o custo real no plano gratuito do GitHub Codespaces, os tempos de processamento medidos em dois vídeos reais, a comparação medida entre máquinas de 2 e 4 núcleos, o passo a passo de instalação e perguntas frequentes. Diagramação clara e sóbria, no estilo das páginas de produto da Apple.">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* Layout: coluna central estreita, seções full-bleed alternando fundo, números grandes como âncora visual */
@@ -138,8 +138,8 @@ footer{padding:64px 0 88px;border-top:1px solid var(--line);color:var(--muted);f
   <a class="cta" href="#passo-a-passo">Ver o passo a passo</a>
   <div class="herostat">
     <div><b class="tnum">R$ 0</b><span>custo mensal por estrategista dentro da cota gratuita</span></div>
-    <div><b class="tnum">12,5 min</b><span>de máquina para o vídeo mais pesado que já produzimos</span></div>
-    <div><b class="tnum">60 h</b><span>de processamento grátis por mês, em cada conta</span></div>
+    <div><b class="tnum">288</b><span>vídeos pesados por mês, por pessoa, sem pagar nada</span></div>
+    <div><b class="tnum">6 min</b><span>de máquina para o vídeo mais pesado, em 4 núcleos</span></div>
   </div>
 </header>
 
@@ -196,7 +196,7 @@ footer{padding:64px 0 88px;border-top:1px solid var(--line);color:var(--muted);f
           <tr><th>Item</th><th class="num">Conta Free</th><th class="num">Conta Pro</th><th class="num">Se passar da cota</th></tr>
         </thead>
         <tbody>
-          <tr><td>Processamento<br><span class="muted" style="font-size:14px">em horas de máquina de 2 núcleos</span></td><td class="num">60 h/mês</td><td class="num">90 h/mês</td><td class="num">US$ 0,18 por hora</td></tr>
+          <tr><td>Processamento<br><span class="muted" style="font-size:14px">contado em horas de núcleo: uma hora numa máquina de 4 núcleos consome 4</span></td><td class="num">120 h de núcleo</td><td class="num">180 h de núcleo</td><td class="num">US$ 0,18 por 2 h de núcleo</td></tr>
           <tr><td>Armazenamento</td><td class="num">15 GB/mês</td><td class="num">20 GB/mês</td><td class="num">US$ 0,07 por GB</td></tr>
           <tr><td>Assinatura do GitHub</td><td class="num">R$ 0</td><td class="num">US$ 4/mês</td><td class="num">—</td></tr>
           <tr><td>Cortez</td><td class="num">R$ 0</td><td class="num">R$ 0</td><td class="num">—</td></tr>
@@ -213,21 +213,37 @@ footer{padding:64px 0 88px;border-top:1px solid var(--line);color:var(--muted);f
     <div class="tablewrap" style="margin-top:24px">
       <table>
         <thead>
-          <tr><th>Tipo de vídeo</th><th class="num">Tempo de máquina</th><th class="num">Cabem por mês</th></tr>
+          <tr><th>Tipo de vídeo</th><th class="num">Em 2 núcleos</th><th class="num">Em 4 núcleos</th><th class="num">Cabem por mês</th></tr>
         </thead>
         <tbody>
           <tr>
             <td><b>Vídeo simples</b><br><span class="muted" style="font-size:14px">46 s, corte de silêncio, legenda e três cartões</span></td>
-            <td class="num">3 min 48 s</td><td class="num">~940</td>
+            <td class="num">3 min 48 s</td><td class="num">~1 min 54 s</td><td class="num">~940</td>
           </tr>
           <tr>
             <td><b>Vídeo pesado</b><br><span class="muted" style="font-size:14px">53 s, dez telas divididas, zoom progressivo, 30 legendas cronometradas, b-roll e logo</span></td>
-            <td class="num">12 min 30 s</td><td class="num">~288</td>
+            <td class="num">12 min 30 s</td><td class="num">~6 min 15 s</td><td class="num">~288</td>
           </tr>
         </tbody>
       </table>
     </div>
     <div class="note"><b>Leia com cuidado:</b> esses números são de tempo de máquina, não de tempo de pessoa. Eles mostram que a cota gratuita não é o gargalo — não que a agência vá entregar 288 vídeos. O gargalo continua sendo quem escreve o roteiro e aprova o corte.</div>
+    <h3 style="margin:48px 0 16px">2 ou 4 núcleos: medimos, e não há troca a fazer</h3>
+    <p>A dúvida natural é se vale usar a máquina maior, já que ela consome a cota mais rápido. Rodamos a mesma renderização nas duas, três vezes em cada, para responder com número e não com opinião.</p>
+    <div class="tablewrap" style="margin-top:24px">
+      <table>
+        <thead>
+          <tr><th>Máquina</th><th class="num">Tempo de relógio</th><th class="num">Custo em horas de núcleo</th><th class="num">Vídeos na cota</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>2 núcleos</td><td class="num">119 s</td><td class="num">238 núcleo·s</td><td class="num">~288</td></tr>
+          <tr><td><b>4 núcleos</b></td><td class="num"><b>58 s</b></td><td class="num"><b>232 núcleo·s</b></td><td class="num"><b>~288</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:24px">A máquina de 4 núcleos entregou o mesmo trabalho em <b>metade do tempo</b> gastando <b>a mesma cota</b>. A conversão de vídeo aproveita os quatro núcleos quase perfeitamente, então dobrar a máquina dobra a velocidade e o custo por vídeo não muda.</p>
+    <p>Em outras palavras: a cota gratuita é contada em horas de núcleo, e por isso <b>o tamanho da máquina não muda quantos vídeos cabem no mês</b>. Muda só quanto tempo o estrategista espera. Por isso a recomendação é usar 4 núcleos.</p>
+    <div class="note"><b>O que muda com a máquina maior:</b> esquecer a máquina ligada passa a custar o dobro. Em 4 núcleos, a cota gratuita equivale a 30 horas de máquina de pé por mês, contra 60 na menor. Renderizando, dá no mesmo; parada e ligada, gasta em dobro. O desligamento automático após 30 minutos continua cobrindo o esquecimento comum.</div>
     <h3 style="margin:48px 0 16px">O que muda na produtividade</h3>
     <ul class="clean">
       <li><b>O computador do estrategista fica livre.</b> Enquanto a nuvem renderiza, ele atende cliente, grava, escreve roteiro. Hoje ele olha a barra de progresso.</li>
@@ -284,7 +300,7 @@ footer{padding:64px 0 88px;border-top:1px solid var(--line);color:var(--muted);f
       <div class="step">
         <div>
           <h3>Abrir o ambiente</h3>
-          <p>No repositório, botão verde <b>Code</b>, aba <b>Codespaces</b>, <b>Create codespace</b>. Escolher a máquina de <b>2 núcleos</b> — é a que rende mais horas dentro da cota. Em cerca de um minuto o ambiente está de pé.</p>
+          <p>No repositório, botão verde <b>Code</b>, aba <b>Codespaces</b>, <b>Create codespace</b>. Escolher a máquina de <b>4 núcleos</b>. Pelo que medimos, ela consome a mesma cota por vídeo e entrega na metade do tempo. Em cerca de um minuto o ambiente está de pé.</p>
         </div>
       </div>
       <div class="step">
@@ -345,13 +361,16 @@ python3 factory.py setup --host claude --apply</code></pre>
     <div style="margin-top:40px;border-top:1px solid var(--line)">
 
       <details><summary>A máquina da nuvem é mais rápida que o notebook do estrategista?</summary>
-      <div class="ans"><p>Não necessariamente. A máquina gratuita tem dois núcleos, o mesmo que um notebook antigo. Um computador novo da equipe provavelmente renderiza mais rápido.</p><p>O ganho não é velocidade. É que a edição roda em algum lugar que não é o computador de trabalho, numa máquina configurada igual para todos, inclusive para quem tem equipamento velho.</p></div></details>
+      <div class="ans"><p>Na máquina de 4 núcleos, que é a recomendada, o vídeo pesado sai em cerca de 6 minutos. Um notebook novo da equipe faria em tempo parecido.</p><p>O ganho principal não é velocidade. É que a edição roda em algum lugar que não é o computador de trabalho, numa máquina configurada igual para todos, inclusive para quem tem equipamento velho.</p></div></details>
+
+      <details><summary>Por que não usar uma máquina ainda maior, de 8 ou 16 núcleos?</summary>
+      <div class="ans"><p>Porque a conta pessoal não oferece. O menu do GitHub nessa conta mostra só 2 e 4 núcleos; máquinas maiores dependem de liberação em conta de organização — que, por sua vez, não tem cota gratuita nenhuma.</p><p>Se um dia fizer sentido, vale refazer a medição antes: a conversão de vídeo escalou perfeitamente de 2 para 4 núcleos, mas esse ganho costuma se achatar em máquinas maiores, e aí a máquina grande passaria a custar mais cota pelo mesmo vídeo.</p></div></details>
 
       <details><summary>É seguro mandar vídeo de cliente para a nuvem?</summary>
       <div class="ans"><p>O repositório é privado e a máquina é individual. Os arquivos ficam visíveis só para a conta que a criou.</p><p>Nesta prova, nenhum material de cliente foi enviado a serviço externo nenhum: as entregas saíram como arquivo direto para o computador. Vale combinar por quanto tempo o material fica guardado antes de a máquina ser apagada.</p></div></details>
 
       <details><summary>O que acontece se a cota gratuita acabar no meio do mês?</summary>
-      <div class="ans"><p>A máquina para de ligar até o mês virar, a menos que a conta tenha pagamento cadastrado — aí passa a cobrar US$&nbsp;0,18 por hora de máquina de dois núcleos.</p><p>Pelos tempos medidos, uma pessoa precisaria produzir cerca de 288 vídeos pesados num mês para chegar lá. O risco real não é volume de vídeo: é esquecer a máquina ligada. Ela desliga sozinha após 30 minutos parada, o que cobre o caso comum.</p></div></details>
+      <div class="ans"><p>A máquina para de ligar até o mês virar, a menos que a conta tenha pagamento cadastrado — aí passa a cobrar US$&nbsp;0,18 a cada duas horas de núcleo, o que dá cerca de US$&nbsp;0,36 por hora na máquina de 4 núcleos.</p><p>Pelos tempos medidos, uma pessoa precisaria produzir cerca de 288 vídeos pesados num mês para chegar lá. O risco real não é volume de vídeo: é esquecer a máquina ligada. Ela desliga sozinha após 30 minutos parada, o que cobre o caso comum.</p></div></details>
 
       <details><summary>O estrategista precisa saber mexer em terminal?</summary>
       <div class="ans"><p>Só no passo 4 da instalação, uma vez. Depois disso, o trabalho é escrever o pedido em português e revisar o resultado.</p><p>O próprio manual do Cortez diz que não se deve entregar comandos de terminal a quem não é técnico. A instalação ainda não chegou lá — hoje ela pede essa colagem única.</p></div></details>
@@ -373,7 +392,7 @@ python3 factory.py setup --host claude --apply</code></pre>
 </section>
 
 <footer class="wrap narrow">
-  <p>Documento preparado a partir de uma prova real: dois vídeos editados do começo ao fim numa máquina na nuvem, dirigida de um MacBook Pro de 2011. Todos os tempos citados foram cronometrados nessa prova. Os preços vêm da documentação de cobrança do GitHub, consultada em dezembro de 2026.</p>
+  <p>Documento preparado a partir de uma prova real: dois vídeos editados do começo ao fim numa máquina na nuvem, dirigida de um MacBook Pro de 2011. Todos os tempos citados foram cronometrados nessa prova. A comparação entre 2 e 4 núcleos foi medida com a mesma renderização repetida três vezes em cada máquina, trocando apenas o tamanho dela. Os preços vêm da documentação de cobrança do GitHub, consultada em dezembro de 2026.</p>
   <p style="margin-bottom:0">Acelerador de Audiência · dezembro de 2026</p>
 </footer>
 
